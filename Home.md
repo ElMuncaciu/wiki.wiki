@@ -35,3 +35,14 @@ Se n fica tudo junto
 * riscado: ~~este texto está riscado~~
 * texto monoespaçado/código: ``print("Olámundo")``
 
+## Links
+
+Para criar Links [Potaratato](link)
+
+Outra forma de criar links é através de referências:
+
+* [Google][Google Site]
+* [Github][Github site]
+
+[Google site ]: https://google.com
+[Github site]: https://github.com
